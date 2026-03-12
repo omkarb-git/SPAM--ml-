@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.ipynb
+!Model Evaluation.ipynb
+.env
+venv/
+env/
+.vscode/
+.idea/
+*.log
